@@ -1,0 +1,7 @@
+# Ignore everything by default
+*
+!.gitignore
+
+# Include R and data directories
+!R/
+!data/
